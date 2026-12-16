@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "psephology-ai",
+  "version": "0.1.0",
+  "description": "Look up UK election results, candidates, parties and council control. Browse election history and by-election records with a consistent source for public data. A signed-in account is required. Existing Council Portfolio access is required for portfolio lookups. The connector is read-only.",
+  "author": {
+    "name": "BrellaCo",
+    "url": "https://psephology.ai"
+  },
+  "homepage": "https://psephology.ai",
+  "license": "MIT",
+  "keywords": [
+    "elections",
+    "uk-politics",
+    "psephology",
+    "data",
+    "mcp"
+  ]
+}
